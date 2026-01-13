@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced Plotting Toolkit</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <!-- Mast / Header Bars -->
+  <div class="mast">
+    <div class="mast__bar mast__bar--dark"></div>
+    <div class="mast__bar mast__bar--mid"></div>
+    <div class="mast__bar mast__bar--light"></div>
+  </div>
+
+  <!-- Layout wrapper -->
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar__section">
+        <div class="sidebar__title">Links</div>
+        <ul class="sidebar__list">
+          <li><a href="index.html">Back to Main Website</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar__section">
+        <div class="sidebar__title">Table Of Contents</div>
+        <ul class="sidebar__list">
+          <li><a href="#contents">Contents</a></li>
+          <li><a href="#quick-ref">Plotting Quick Reference</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar__section">
+        <div class="sidebar__title">Next topic</div>
+        <ul class="sidebar__list">
+          <li><a href="#user-guide">User Guide</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar__section">
+        <div class="sidebar__title">Quick search</div>
+        <form class="sidebar__search" action="#" method="get">
+          <input type="text" placeholder="Enter search terms…">
+        </form>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <!-- Page title -->
+      <section class="page-header">
+        <h1 class="page-title">Oscilloscope & WfGen</h1>
+        <p class="page-subtitle">
+          Welcome! The Advanced Plotting Toolkit is an open-source project which brings modern plotting to LabVIEW,
+          by providing a native, stand-alone LabVIEW version of the “matplotlib” visualization library.
+        </p>
+        <p>See Getting Started for a quick introduction to the Toolkit.</p>
+        <p>Check out the Examples section to download example VIs.</p>
+      </section>
+
+      <!-- Contents -->
+      <section id="contents" class="block">
+        <div class="block__header">Contents</div>
+        <div class="toc">
+          <div class="toc__group">
+            <div class="toc__title">User Guide</div>
+            <ul class="toc__list">
+              <li><a href="#getting-started">Getting Started</a></li>
+              <li><a href="#examples">Examples</a></li>
+              <li><a href="#using-color">Using Color</a></li>
+              <li><a href="#inline-text">Using Inline Text Markup</a></li>
+              <li><a href="#polar-plots">Making Polar Plots</a></li>
+              <li><a href="#error-codes">Error Codes</a></li>
+              <li><a href="#embedding-toolkit">Embedding the Toolkit in Your Application</a></li>
+              <li><a href="#license">License Agreements and Acknowledgements</a></li>
+            </ul>
+          </div>
+
+          <div class="toc__group">
+            <div class="toc__title">VI Reference Documentation</div>
+            <ul class="toc__list">
+              <li><a href="#core-vis">Core VIs</a></li>
+              <li><a href="#2d-data">2D Data</a></li>
+              <li><a href="#annotation">Annotation</a></li>
+              <li><a href="#plot-config">Plot Config and Setup</a></li>
+              <li><a href="#other-vis">Other VIs</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Plotting Quick Reference -->
+      <section id="quick-ref" class="block">
+        <div class="block__header">Plotting Quick Reference</div>
+        <div class="thumbs">
+          <figure class="thumb">
+            <img src="assets/images/quickref/view-array.png" alt="View Array" loading="lazy">
+            <figcaption>View Array</figcaption>
+          </figure>
+
+          <figure class="thumb">
+            <img src="assets/images/quickref/contour.png" alt="Contour" loading="lazy">
+            <figcaption>Contour</figcaption>
+          </figure>
+
+          <figure class="thumb">
+            <img src="assets/images/quickref/filled-contour.png" alt="Filled Contour" loading="lazy">
+            <figcaption>Filled Contour</figcaption>
+          </figure>
+
+          <figure class="thumb">
+            <img src="assets/images/quickref/hist2d.png" alt="2D Histogram" loading="lazy">
+            <figcaption>2D Histogram</figcaption>
+          </figure>
+
+          <figure class="thumb">
+            <img src="assets/images/quickref/streamlines.png" alt="Streamlines" loading="lazy">
+            <figcaption>Streamlines</figcaption>
+          </figure>
+
+          <figure class="thumb">
+            <img src="assets/images/quickref/vector-arrows.png" alt="Vector Arrows" loading="lazy">
+            <figcaption>Vector Arrows</figcaption>
+          </figure>
+
+          <figure class="thumb">
+            <img src="assets/images/quickref/line-plot.png" alt="Line Plot" loading="lazy">
+            <figcaption>Line Plot</figcaption>
+          </figure>
+
+          <figure class="thumb">
+            <img src="assets/images/quickref/scatter-plot.png" alt="Scatter Plot" loading="lazy">
+            <figcaption>Scatter Plot</figcaption>
+          </figure>
+
+          <figure class="thumb">
+            <img src="assets/images/quickref/bar-plot.png" alt="Bar Plot" loading="lazy">
+            <figcaption>Bar Plot</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Optional anchor to match sidebar -->
+      <section id="user-guide" class="block">
+        <div class="block__header">User Guide</div>
+        <p style="color:#64748b;">(Section placeholder. Link targets in the sidebar will scroll here.)</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

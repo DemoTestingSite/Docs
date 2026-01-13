@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DAT USB Oscilloscope — Download</title>
+  <link rel="stylesheet" href="styles/extra.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="assets/DAT-SYSTEMS.jpg" alt="DAT Systems Logo" style="height:60px; margin-bottom:12px;">
+    <h1>DAT USB Oscilloscope</h1>
+    <p><strong>Download installers, check system requirements, and get started quickly.</strong></p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="download.html">Download</a>
+    <a href="docs.html">Docs</a>
+    <a href="project.html">Project Info</a>
+  </nav>    
+
+  <div class="container">
+
+    <!-- Hero -->
+    <div class="section">
+      <div class="dat-hero">
+        <div>
+          <h1>Download DAT USB Oscilloscope</h1>
+        </div>
+        <div class="dat-card">
+          <h3 style="margin-top:0;">Latest Version</h3>
+          <ul>
+            <li><strong>Version:</strong> 1.1.0</li>
+            <li><strong>Release date:</strong> ----</li>
+            <li><strong>Build:</strong> Waveforms LV_24.01‑09‑25</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- System Requirements -->
+    <div class="section" id="system-requirements">
+      <h2>System Requirements</h2>
+
+      <div class="admonition">
+        <p class="admonition-title">Summary</p>
+        <p>
+          DAT USB Oscilloscope is optimized for modern 64‑bit systems.
+          It runs on Windows 10/11 and most mainstream Linux distributions.
+        </p>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Minimum</th>
+            <th>Recommended</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Operating System</td>
+            <td>Windows 10 (21H2+), Ubuntu 22.04+, Fedora 38+, Debian 12</td>
+            <td>Windows 10 (23H2), Ubuntu 24.04 LTS</td>
+            <td>64‑bit required</td>
+          </tr>
+          <tr>
+            <td>CPU</td>
+            <td>Dual‑core x64 @ 2.0 GHz</td>
+            <td>Quad‑core x64 @ 3.0 GHz+</td>
+            <td>More cores benefit FFT/STFT workloads</td>
+          </tr>
+          <tr>
+            <td>RAM</td>
+            <td>8 GB</td>
+            <td>16 GB</td>
+            <td>Large record lengths and persistence displays use more memory</td>
+          </tr>
+          <tr>
+            <td>Storage</td>
+            <td>1 GB free</td>
+            <td>SSD recommended</td>
+            <td>For captures, logs, and analysis exports</td>
+          </tr>
+          <tr>
+            <td>USB</td>
+            <td>USB 2.0</td>
+            <td>USB 3.0/3.1 Gen1</td>
+            <td>USB 3.x increases sustained sample throughput</td>
+          </tr>
+          <tr>
+            <td>Display</td>
+            <td>----</td>
+            <td>----</td>
+            <td>UI scales; 10×10 grid looks best at ≥1080p</td>
+          </tr>
+          <tr>
+            <td>Permissions</td>
+            <td>Admin (Windows) / udev rules (Linux)</td>
+            <td>—</td>
+            <td>Device access requires driver or udev rule</td>
+          </tr>
+          <tr>
+            <td>Dependencies (Linux)</td>
+            <td>glibc ≥ 2.31, libusb ≥ 1.0, udev</td>
+            <td>—</td>
+            <td>AppImage bundles most libs; install udev rules</td>
+          </tr>
+        </tbody>
+      </table>
+
+      
+    <!-- Install Steps -->
+    <div class="section">
+      <h2>Install &amp; Setup</h2>
+
+      <h3>Windows</h3>
+      <ol>
+        <li>Download <strong>DAT‑Oscilloscope‑Setup‑Windows‑x64.exe</strong>.</li>
+        <li>Run the installer (requires Administrator privileges).</li>
+        <li>Plug in the DAT Oscilloscope via USB; drivers install automatically.</li>
+        <li>Launch the app and select your device in the source dropdown.</li>
+      </ol>
+
+      <h3>Linux (AppImage)</h3>
+      <ol>
+        <li>Download <strong>DAT‑Oscilloscope‑Setup‑Linux‑x86_64.AppImage</strong>.</li>
+        <li>Make it executable:
+          <code>chmod +x DAT‑Oscilloscope‑Setup‑Linux-x86_64.AppImage</code>
+        </li>
+        <li>Run the AppImage: <code>./DAT‑Oscilloscope‑Setup‑Linux-x86_64.AppImage</code></li>
+        <li>Create udev rule if the device isn’t detected:
+          <pre><code># /etc/udev/rules.d/99-dat-osc.rules
+SUBSYSTEM=="usb", ATTR{idVendor}=="1234", ATTR{idProduct}=="5678", MODE="0666"
+# Then: sudo udevadm control --reload-rules && sudo udevadm trigger
+</code></pre>
+        </li>
+      </ol>
+
+      <div class="admonition">
+        <p class="admonition-title">Tip</p>
+        <p>For best performance, connect to a USB 3.0 port and close background apps during long captures.</p>
+      </div>
+    </div>
+
+    <!-- Checksums -->
+    <div class="section" id="checksums">
+      <h2>Checksums</h2>
+      <p>Verify downloads to ensure file integrity:</p>
+      <pre><code># Windows (PowerShell)
+Get-FileHash .\DAT-Oscilloscope-Setup-Windows-x64.exe -Algorithm SHA256
+
+# Linux/macOS
+sha256sum DAT-Oscilloscope-Setup-Linux-x86_64.AppImage
+</code></pre>
+
+      <table>
+        <thead>
+          <tr>
+            <th>File</th>
+            <th>SHA‑256</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>DAT‑Oscilloscope‑Setup‑Windows‑x64.exe</td>
+            <td><code>----</code></td>
+          </tr>
+          <tr>
+            <td>DAT‑Oscilloscope‑Setup‑Linux‑x86_64.AppImage</td>
+            <td><code>----</code></td>
+          </tr>
+          <tr>
+            <td>DAT‑SDK.zip</td>
+            <td><code>----</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Release Notes -->
+    <div class="section" id="release-notes">
+      <h2>Release Notes</h2>
+
+      <div class="dat-card">
+        <h3 style="margin-top:0;">1.1.0 — 2026‑01‑10</h3>
+        <ul>
+          <li>Improved FFT pipeline (faster windowing and peak detection)</li>
+          <li>STFT spectrogram rendering optimizations</li>
+          <li>Bug fixes in persistence display and histogram binning</li>
+        </ul>
+      </div>
+
+      <div class="dat-card">
+        <h3 style="margin-top:0;">1.0.2 — 2025‑11‑02</h3>
+        <ul>
+          <li>Driver stability updates for USB 3.0 controllers</li>
+          <li>UI tweaks for 10×10 grid visualizations</li>
+        </ul>
+      </div>
+
+      <p style="margin-top:.8rem;">
+        Older builds: assets/downloads/archives/archives folder</a>
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 DAT Systems. All rights reserved.
+  </footer>
+</body>
+</html>
