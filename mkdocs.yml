@@ -1,7 +1,0 @@
-
-site_name: DAT USB Oscilloscope Docs
-site_url: https://DemoTestingSite.github.io/docs/
-docs_dir: mkdocs_src/docs      # where markdown lives
-site_dir: docs                 # output folder for built HTML
-theme:
-  name: material
